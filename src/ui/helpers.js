@@ -34,9 +34,3 @@ export function renderTags(container, items, onRemove) {
     btn.addEventListener('click', () => onRemove(parseInt(btn.dataset.index)));
   });
 }
-
-export function showSaveIndicator() {
-  const el = document.getElementById('save-indicator');
-  el.classList.add('show');
-  setTimeout(() => el.classList.remove('show'), 1500);
-}

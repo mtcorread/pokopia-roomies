@@ -1,10 +1,9 @@
 import {
-  allPokemon, pokemonPrefs,
+  pokemonPrefs,
   sharedCategories, setIntersection,
   getHabitat, habitatsConflict, groupHasHabitatConflict, getGroupHabitatConflicts,
   getFamily, sameFamily, familyBonds,
 } from './data.js';
-import { settings, isOwned, getWorld } from './settings.js';
 
 // Cluster scoring: prioritizes group-wide shared categories, sub-group pairs as tiebreaker
 // Formula: (groupWideCats^2 * groupSize * 100) + subGroupHappyPairs
@@ -62,169 +61,6 @@ function happyPairsDelta(a, b) {
     }
   }
   return delta;
-}
-
-export function getPool(ownedOnly, worldFilter) {
-  let pool = allPokemon;
-  if (ownedOnly) {
-    pool = pool.filter(p => isOwned(p));
-  }
-  if (worldFilter) {
-    pool = pool.filter(p => isOwned(p) && getWorld(p) === worldFilter);
-  }
-  return pool;
-}
-
-export function findBestGroups(groupSize, topN, mustInclude, ownedOnly, worldFilter, respectHabitats) {
-  const pool = getPool(ownedOnly, worldFilter);
-  if (mustInclude && mustInclude.length > 0) {
-    return findWithMustInclude(groupSize, topN, mustInclude, pool, respectHabitats);
-  }
-  return findGlobal(groupSize, topN, pool, respectHabitats);
-}
-
-function findWithMustInclude(groupSize, topN, mustInclude, pool, respectHabitats) {
-  const forcedCats = sharedCategories(mustInclude);
-  if (forcedCats.size === 0) return [];
-
-  const remainingSlots = groupSize - mustInclude.length;
-  if (remainingSlots <= 0) {
-    return [{ group: [...mustInclude], categories: forcedCats, habitatConflict: groupHasHabitatConflict(mustInclude) }];
-  }
-
-  const mustSet = new Set(mustInclude);
-  const candidates = [];
-  for (const p of pool) {
-    if (mustSet.has(p)) continue;
-    if (respectHabitats && mustInclude.some(m => habitatsConflict(getHabitat(m), getHabitat(p)))) continue;
-    const overlap = setIntersection(pokemonPrefs[p], forcedCats);
-    if (overlap.size > 0) {
-      candidates.push({ name: p, overlap: overlap.size });
-    }
-  }
-  candidates.sort((a, b) => b.overlap - a.overlap);
-  const cPool = candidates.map(c => c.name).slice(0, 80);
-
-  const results = [];
-  const seen = new Set();
-
-  function combine(start, current) {
-    if (current.length === remainingSlots) {
-      const group = [...mustInclude, ...current].sort();
-      const key = group.join('|');
-      if (seen.has(key)) return;
-      seen.add(key);
-      if (respectHabitats && groupHasHabitatConflict(group)) return;
-      const common = sharedCategories(group);
-      if (common.size > 0) {
-        results.push({ group, categories: common, habitatConflict: false });
-      }
-      return;
-    }
-    const remaining = remainingSlots - current.length;
-    for (let i = start; i <= cPool.length - remaining; i++) {
-      if (respectHabitats) {
-        const newP = cPool[i];
-        const conflict = current.some(c => habitatsConflict(getHabitat(c), getHabitat(newP)));
-        if (conflict) continue;
-      }
-      current.push(cPool[i]);
-      combine(i + 1, current);
-      current.pop();
-      if (results.length > topN * 10) return;
-    }
-  }
-
-  combine(0, []);
-  results.sort((a, b) => b.categories.size - a.categories.size);
-  return results.slice(0, topN);
-}
-
-function findGlobal(groupSize, topN, pool, respectHabitats) {
-  const sorted = [...pool].sort((a, b) =>
-    pokemonPrefs[b].size - pokemonPrefs[a].size
-  );
-  const searchPool = sorted.slice(0, 150);
-
-  const pairScores = [];
-  for (let i = 0; i < searchPool.length; i++) {
-    for (let j = i + 1; j < searchPool.length; j++) {
-      if (respectHabitats && habitatsConflict(getHabitat(searchPool[i]), getHabitat(searchPool[j]))) continue;
-      const common = setIntersection(pokemonPrefs[searchPool[i]], pokemonPrefs[searchPool[j]]);
-      if (common.size > 0) {
-        pairScores.push({ p1: searchPool[i], p2: searchPool[j], cats: common, score: common.size });
-      }
-    }
-  }
-  pairScores.sort((a, b) => b.score - a.score);
-
-  if (groupSize === 2) {
-    return pairScores.slice(0, topN).map(ps => ({
-      group: [ps.p1, ps.p2].sort(),
-      categories: ps.cats,
-      habitatConflict: false,
-    }));
-  }
-
-  const results = [];
-  const seen = new Set();
-  const topPairs = pairScores.slice(0, 300);
-
-  for (const { p1, p2, cats: pairCats } of topPairs) {
-    const compatible = [];
-    for (const p of searchPool) {
-      if (p === p1 || p === p2) continue;
-      if (respectHabitats && (habitatsConflict(getHabitat(p), getHabitat(p1)) || habitatsConflict(getHabitat(p), getHabitat(p2)))) continue;
-      const overlap = setIntersection(pokemonPrefs[p], pairCats);
-      if (overlap.size > 0) {
-        compatible.push({ name: p, overlap: overlap.size });
-      }
-    }
-    compatible.sort((a, b) => b.overlap - a.overlap);
-    const compat = compatible.map(c => c.name).slice(0, 50);
-
-    const remaining = groupSize - 2;
-    if (compat.length < remaining) continue;
-
-    let count = 0;
-    function expand(start, current) {
-      if (current.length === remaining) {
-        const group = [p1, p2, ...current].sort();
-        const key = group.join('|');
-        if (seen.has(key)) return;
-        seen.add(key);
-        if (respectHabitats && groupHasHabitatConflict(group)) return;
-        const common = sharedCategories(group);
-        if (common.size > 0) {
-          results.push({ group, categories: common, habitatConflict: false });
-        }
-        count++;
-        return;
-      }
-      const rem = remaining - current.length;
-      for (let i = start; i <= compat.length - rem; i++) {
-        if (respectHabitats) {
-          const newP = compat[i];
-          if (current.some(c => habitatsConflict(getHabitat(c), getHabitat(newP)))) continue;
-        }
-        current.push(compat[i]);
-        expand(i + 1, current);
-        current.pop();
-        if (count > 200) return;
-      }
-    }
-
-    expand(0, []);
-    if (results.length > topN * 20) break;
-  }
-
-  results.sort((a, b) => b.categories.size - a.categories.size);
-  return results.slice(0, topN);
-}
-
-export function planAll(houseSize, respectHabitats, evoPriority) {
-  const pool = [...allPokemon];
-  return planWithPool(pool, houseSize, respectHabitats, evoPriority);
 }
 
 export function planWithPool(pool, mode, respectHabitats, evoPriority) {
@@ -351,6 +187,10 @@ function planAutoWithPool(pool, respectHabitats, evoPriority) {
             houses[i] = srcWithout;
             houses[j] = dstWith;
             localImproved = true;
+            // p has left houses[i]: stop, and re-read this slot. Carrying on
+            // would copy p into more clusters and drop its neighbours.
+            a--;
+            break;
           }
         }
       }
@@ -409,13 +249,6 @@ function planAutoWithPool(pool, respectHabitats, evoPriority) {
   const totalScore = houses.reduce((sum, h) => sum + clusterScore(h), 0);
 
   return { houses, leftover, totalScore, habitatConflicts, familyBondsTotal, absorbedInfo, iterations: 0 };
-}
-
-export function planWorld(world, houseSize, respectHabitats, evoPriority) {
-  const pool = Object.entries(settings.owned)
-    .filter(([_, info]) => info.world === world)
-    .map(([name]) => name);
-  return planWithPool(pool, houseSize, respectHabitats, evoPriority);
 }
 
 function planMaxWithPool(pool, maxSize, respectHabitats, evoPriority) {

@@ -326,11 +326,3 @@ export function spriteImg(name, cls = '') {
   const c = cls ? ` ${cls}` : '';
   return `<img class="pkmn-sprite${c}" src="${BASE}sprites/${file}" alt="" loading="lazy">`;
 }
-
-/**
- * Returns the sprite URL for a Pokemon, or null if not found.
- */
-export function spriteUrl(name) {
-  const file = SPRITE_MAP[name];
-  return file ? `${BASE}sprites/${file}` : null;
-}

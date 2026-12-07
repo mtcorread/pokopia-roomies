@@ -170,10 +170,10 @@ function renderPlanResults(result, mode) {
 
   container.innerHTML = html;
 
-  container.addEventListener('click', (e) => {
+  container.onclick = (e) => {
     const badge = e.target.closest('.pokemon-badge');
     if (badge) showPokemonPopup(badge.dataset.pokemon);
-  });
+  };
 }
 
 function getPool() {

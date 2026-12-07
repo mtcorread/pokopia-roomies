@@ -1,13 +1,35 @@
 import { pokemonPrefs } from './data.js';
 
-const STORAGE_KEY = 'pokopia-settings';
+// '' = the offline worlds; each cloud island is a separate collection under its own key.
+let STORAGE_KEY = 'pokopia-settings';
 
 export let settings = { owned: {} };
 
 let saveTimeout = null;
 
+// ponytail: numbered islands, no rename/delete. Add when someone needs it.
+function initPlace() {
+  const select = document.getElementById('place-select');
+  const place = Number(localStorage.getItem('pokopia-place')) || 0;
+  const count = Math.max(Number(localStorage.getItem('pokopia-islands')) || 1, place);
+  select.add(new Option('Offline worlds', 0));
+  for (let i = 1; i <= count; i++) select.add(new Option(`Cloud Island ${i}`, i));
+  select.add(new Option('+ New Cloud Island', count + 1));
+  select.value = place;
+  select.addEventListener('change', () => {
+    localStorage.setItem('pokopia-place', select.value);
+    localStorage.setItem('pokopia-islands', Math.max(count, select.value));
+    location.reload();
+  });
+  if (place) {
+    STORAGE_KEY += `:island-${place}`;
+    document.body.classList.add('on-island');
+  }
+}
+
 export function loadSettings() {
   try {
+    initPlace();
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored) {
       settings = JSON.parse(stored);
@@ -64,12 +86,6 @@ export function isOwned(name) {
 
 export function getWorld(name) {
   return settings.owned[name]?.world || '';
-}
-
-export function getOwnedInWorld(world) {
-  return Object.entries(settings.owned)
-    .filter(([_, info]) => info.world === world)
-    .map(([name]) => name);
 }
 
 export function updateOwnedBadge() {

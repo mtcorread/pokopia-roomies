@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "esbuild test/auto-plan.js --bundle --platform=node --format=esm --log-level=warning | node --input-type=module"
   },
   "devDependencies": {
     "vite": "^6.0.0"

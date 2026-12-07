@@ -66,7 +66,7 @@ export function renderMyPokemon() {
     </div>`;
   }).join('');
 
-  grid.addEventListener('click', handleGridClick);
+  grid.onclick = handleGridClick;
   grid.querySelectorAll('select[data-action="world"]').forEach(sel => {
     sel.addEventListener('change', (e) => {
       const card = e.target.closest('.owned-card');
