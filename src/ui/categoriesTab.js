@@ -1,4 +1,4 @@
-import { pokemonPrefs, catToPokemon, getHabitat, getFamily, getFamilyMembers } from '../data.js';
+import { pokemonPrefs, catToPokemon, getHabitat, familyLine } from '../data.js';
 import { isOwned, getWorld } from '../settings.js';
 import { esc, worldToClass, habitatBadge, catLink } from './helpers.js';
 import { showPokemonInfo } from './infoTab.js';
@@ -51,7 +51,7 @@ export function showCategoryDetail(catName) {
       const h = getHabitat(p);
       const owned = isOwned(p);
       const world = getWorld(p);
-      const fam = getFamily(p) >= 0 ? getFamilyMembers(p) : null;
+      const fam = familyLine(p);
       return `<div class="cat-pokemon-card" data-pokemon="${esc(p)}">
         <div class="pkmn-name">
           ${spriteImg(p)}${owned ? '<span class="world-dot ' + worldToClass(world || '') + '"></span>' : ''}${esc(p)}
@@ -61,7 +61,7 @@ export function showCategoryDetail(catName) {
         <div class="pkmn-meta">
           ${cats.map(c => catLink(c, `pkmn-cat ${c === catName ? 'current' : ''}`)).join('')}
         </div>
-        ${fam ? `<div style="font-size:12px;color:var(--text-dim);width:100%;">Family: ${fam.map(esc).join(' → ')}</div>` : ''}
+        ${fam ? `<div style="font-size:12px;color:var(--text-dim);width:100%;">Family: ${esc(fam)}</div>` : ''}
       </div>`;
     }).join('')}
   `;

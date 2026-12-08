@@ -12,7 +12,8 @@
         "Tatsugiri Droopy Form",
         "Stereo Rotom",
         "Porygon",
-        "Tinkaton"
+        "Tinkaton",
+        "Stunfisk"
       ]
     },
     "Cleanliness": {
@@ -59,7 +60,14 @@
         "Frogadier",
         "Greninja",
         "Vaporeon",
-        "Suicune"
+        "Suicune",
+        "Milotic",
+        "Lanturn",
+        "Corsola",
+        "Floatzel",
+        "Alomomola",
+        "Brionne",
+        "Primarina"
       ]
     },
     "Colorful stuff": {
@@ -88,7 +96,17 @@
         "Porygon-Z",
         "Misdreavus",
         "Sprigatito",
-        "Floragato"
+        "Floragato",
+        "Staryu",
+        "Starmie",
+        "Finneon",
+        "Lumineon",
+        "Alomomola",
+        "Inkay",
+        "Malamar",
+        "Mareanie",
+        "Toxapex",
+        "Bruxish"
       ]
     },
     "Complicated stuff": {
@@ -116,7 +134,10 @@
         "Wattrel",
         "Espeon",
         "Mewtwo",
-        "Mew"
+        "Mew",
+        "Starmie",
+        "Inkay",
+        "Malamar"
       ]
     },
     "Construction": {
@@ -132,7 +153,6 @@
         "Blaziken",
         "Makuhita",
         "Hariyama",
-        "Trubbish",
         "Machop",
         "Machoke",
         "Machamp",
@@ -144,7 +164,11 @@
         "Gallade",
         "Tinkatink",
         "Tinkatuff",
-        "Tinkaton"
+        "Tinkaton",
+        "Marshtomp",
+        "Swampert",
+        "Corphish",
+        "Crawdaunt"
       ]
     },
     "Containers": {
@@ -186,7 +210,15 @@
         "Corviknight",
         "Sprigatito",
         "Amaura",
-        "Volcanion"
+        "Volcanion",
+        "Trubbish",
+        "Pumpkaboo",
+        "Applin",
+        "Dipplin",
+        "Hydrapple",
+        "Shellder",
+        "Cloyster",
+        "Toxapex"
       ]
     },
     "Cute stuff": {
@@ -254,7 +286,13 @@
         "Umbreon",
         "Leafeon",
         "Glaceon",
-        "Sylveon"
+        "Sylveon",
+        "Luvdisc",
+        "Alomomola",
+        "Popplio",
+        "Primarina",
+        "Phione",
+        "Manaphy"
       ]
     },
     "Electronics": {
@@ -294,7 +332,11 @@
         "Kilowattrel",
         "Jolteon",
         "Raikou",
-        "Zapdos"
+        "Zapdos",
+        "Chinchou",
+        "Lanturn",
+        "Stunfisk",
+        "Pincurchin"
       ]
     },
     "Exercise": {
@@ -362,7 +404,19 @@
         "Bastiodon",
         "Tyrunt",
         "Tyrantrum",
-        "Entei"
+        "Entei",
+        "Flapple",
+        "Kingdra",
+        "Croconaw",
+        "Feraligatr",
+        "Swampert",
+        "Carvanha",
+        "Sharpedo",
+        "Corphish",
+        "Crawdaunt",
+        "Golisopod",
+        "Drednaw",
+        "Veluza"
       ]
     },
     "Fabric": {
@@ -397,7 +451,12 @@
         "Gallade",
         "Duskull",
         "Leafeon",
-        "Sylveon"
+        "Sylveon",
+        "Croconaw",
+        "Finneon",
+        "Frillish Male Form",
+        "Frillish Female Form",
+        "Chewtle"
       ]
     },
     "Garbage": {
@@ -423,7 +482,10 @@
         "Arbok",
         "Toxel",
         "Glimmet",
-        "Glimmora"
+        "Glimmora",
+        "Mareanie",
+        "Toxapex",
+        "Wimpod"
       ]
     },
     "Gatherings": {
@@ -447,7 +509,12 @@
         "Riolu",
         "Politoed",
         "Wattrel",
-        "Kilowattrel"
+        "Kilowattrel",
+        "Tatsugiri Curly Form",
+        "Dipplin",
+        "Hydrapple",
+        "Wiglett",
+        "Wugtrio"
       ]
     },
     "Glass stuff": {
@@ -481,13 +548,90 @@
         "Glaceon",
         "Kyogre",
         "Raikou",
-        "Zapdos"
+        "Zapdos",
+        "Feebas",
+        "Milotic",
+        "Chinchou",
+        "Lanturn",
+        "Corsola",
+        "Finneon",
+        "Lumineon"
       ]
     },
     "Group Activities": {
-      "url": "https://www.serebii.net/pokemonpokopia/favorites/groupactivites.shtml",
+      "url": "https://www.serebii.net/pokemonpokopia/favorites/groupactivities.shtml",
       "pokemon": [
-        "Squirtle"
+        "Squirtle",
+        "Bulbasaur",
+        "Charmander",
+        "Slowbro",
+        "Slowking",
+        "Magnemite",
+        "Magneton",
+        "Cubone",
+        "Tyrogue",
+        "Hitmonlee",
+        "Hitmonchan",
+        "Hitmontop",
+        "Professor Tangrowth",
+        "Magikarp",
+        "Volbeat",
+        "Illumise",
+        "Combee",
+        "Gurdurr",
+        "Conkeldurr",
+        "Pikachu",
+        "Raichu",
+        "Meowth",
+        "Persian",
+        "Gastly",
+        "Haunter",
+        "Gengar",
+        "Exeggcute",
+        "Chansey",
+        "Blissey",
+        "Munchlax",
+        "Paldean Wooper",
+        "Zorua",
+        "Zoroark",
+        "Mimikyu",
+        "Pawmi",
+        "Pawmo",
+        "Pawmot",
+        "Tatsugiri Curly Form",
+        "Tatsugiri Droopy Form",
+        "Tatsugiri Stretchy Form",
+        "Clefairy",
+        "Clefable",
+        "Wigglytuff",
+        "Diglett",
+        "Dugtrio",
+        "Machop",
+        "Machoke",
+        "Machamp",
+        "Murkrow",
+        "Mawile",
+        "Stereo Rotom",
+        "Scorbunny",
+        "Raboot",
+        "Cinderace",
+        "Greedent",
+        "Dachsbun",
+        "Poliwrath",
+        "Politoed",
+        "Mismagius",
+        "Plusle",
+        "Minun",
+        "Dusknoir",
+        "Dedenne",
+        "Dreepy",
+        "Drakloak",
+        "Dragapult",
+        "Tinkatuff",
+        "Cranidos",
+        "Amaura",
+        "Eevee",
+        "Glaceon"
       ]
     },
     "Hard stuff": {
@@ -532,7 +676,11 @@
         "Tyrunt",
         "Tyrantrum",
         "Amaura",
-        "Aurorus"
+        "Aurorus",
+        "Shellder",
+        "Bruxish",
+        "Chewtle",
+        "Drednaw"
       ]
     },
     "Healing": {
@@ -560,7 +708,22 @@
         "Gardevoir",
         "Gallade",
         "Leafeon",
-        "Suicune"
+        "Suicune",
+        "Slowpoke",
+        "Slowbro",
+        "Slowking",
+        "Goomy",
+        "Sliggoo",
+        "Goodra",
+        "Psyduck",
+        "Lapras",
+        "Flapple",
+        "Crawdaunt",
+        "Luvdisc",
+        "Floatzel",
+        "Alomomola",
+        "Golisopod",
+        "Manaphy"
       ]
     },
     "Letters and words": {
@@ -581,7 +744,8 @@
         "Alakazam",
         "Eevee",
         "Umbreon",
-        "Mewtwo"
+        "Mewtwo",
+        "Malamar"
       ]
     },
     "Looks like food": {
@@ -604,7 +768,12 @@
         "Dedenne",
         "Noibat",
         "Noivern",
-        "Tinkatink"
+        "Tinkatink",
+        "Sableye",
+        "Applin",
+        "Flapple",
+        "Appletun",
+        "Dipplin"
       ]
     },
     "Lots of dirt": {
@@ -637,7 +806,14 @@
         "Larvitar",
         "Trapinch",
         "Vibrava",
-        "Flygon"
+        "Flygon",
+        "Mudkip",
+        "Marshtomp",
+        "Swampert",
+        "Barboach",
+        "Whiscash",
+        "Stunfisk",
+        "Wiglett"
       ]
     },
     "Lots of fire": {
@@ -771,7 +947,21 @@
         "Ho-Oh",
         "Hoppip",
         "Skiploom",
-        "Jumpluff"
+        "Jumpluff",
+        "Feebas",
+        "Pumpkaboo",
+        "Gourgeist",
+        "Applin",
+        "Flapple",
+        "Appletun",
+        "Dipplin",
+        "Hydrapple",
+        "Corsola",
+        "Corphish",
+        "Wimpod",
+        "Golisopod",
+        "Dhelmise",
+        "Chewtle"
       ]
     },
     "Lots of water": {
@@ -833,7 +1023,56 @@
         "Suicune",
         "Volcanion",
         "Articuno",
-        "Lugia"
+        "Lugia",
+        "Tatsugiri Curly Form",
+        "Feebas",
+        "Milotic",
+        "Shellder",
+        "Cloyster",
+        "Seadra",
+        "Kingdra",
+        "Staryu",
+        "Starmie",
+        "Totodile",
+        "Croconaw",
+        "Feraligatr",
+        "Chinchou",
+        "Lanturn",
+        "Corsola",
+        "Mudkip",
+        "Marshtomp",
+        "Swampert",
+        "Carvanha",
+        "Sharpedo",
+        "Barboach",
+        "Whiscash",
+        "Corphish",
+        "Crawdaunt",
+        "Luvdisc",
+        "Buizel",
+        "Floatzel",
+        "Finneon",
+        "Lumineon",
+        "Frillish Male Form",
+        "Frillish Female Form",
+        "Jellicent Male Form",
+        "Jellicent Female Form",
+        "Alomomola",
+        "Popplio",
+        "Brionne",
+        "Primarina",
+        "Mareanie",
+        "Toxapex",
+        "Wimpod",
+        "Golisopod",
+        "Bruxish",
+        "Chewtle",
+        "Drednaw",
+        "Wiglett",
+        "Wugtrio",
+        "Veluza",
+        "Phione",
+        "Manaphy"
       ]
     },
     "Luxury": {
@@ -883,7 +1122,15 @@
         "Articuno",
         "Zapdos",
         "Moltres",
-        "Mew"
+        "Mew",
+        "Sableye",
+        "Milotic",
+        "Kingdra",
+        "Feraligatr",
+        "Crawdaunt",
+        "Jellicent Male Form",
+        "Jellicent Female Form",
+        "Golisopod"
       ]
     },
     "Metal stuff": {
@@ -922,7 +1169,8 @@
         "Rampardos",
         "Shieldon",
         "Bastiodon",
-        "Flareon"
+        "Flareon",
+        "Jirachi"
       ]
     },
     "Nice breezes": {
@@ -981,7 +1229,9 @@
         "Ho-Oh",
         "Hoppip",
         "Skiploom",
-        "Jumpluff"
+        "Jumpluff",
+        "Kingdra",
+        "Feraligatr"
       ]
     },
     "Noisy stuff": {
@@ -1004,7 +1254,14 @@
         "Vibrava",
         "Altaria",
         "Aurorus",
-        "Sylveon"
+        "Sylveon",
+        "Zubat",
+        "Golbat",
+        "Gourgeist",
+        "Inkay",
+        "Brionne",
+        "Primarina",
+        "Manaphy"
       ]
     },
     "Ocean vibes": {
@@ -1034,7 +1291,20 @@
         "Kilowattrel",
         "Kyogre",
         "Suicune",
-        "Lugia"
+        "Lugia",
+        "Tatsugiri Curly Form",
+        "Seadra",
+        "Carvanha",
+        "Sharpedo",
+        "Frillish Male Form",
+        "Frillish Female Form",
+        "Jellicent Male Form",
+        "Jellicent Female Form",
+        "Wimpod",
+        "Dhelmise",
+        "Pincurchin",
+        "Phione",
+        "Manaphy"
       ]
     },
     "Play spaces": {
@@ -1060,7 +1330,16 @@
         "Politoed",
         "Mime Jr.",
         "Noivern",
-        "Mew"
+        "Mew",
+        "Horsea",
+        "Totodile",
+        "Mudkip",
+        "Corphish",
+        "Luvdisc",
+        "Buizel",
+        "Popplio",
+        "Brionne",
+        "Primarina"
       ]
     },
     "Pretty flowers": {
@@ -1097,7 +1376,11 @@
         "Leafeon",
         "Hoppip",
         "Skiploom",
-        "Jumpluff"
+        "Jumpluff",
+        "Pumpkaboo",
+        "Gourgeist",
+        "Applin",
+        "Appletun"
       ]
     },
     "Rides": {
@@ -1133,7 +1416,10 @@
         "Dreepy",
         "Drakloak",
         "Dragapult",
-        "Flareon"
+        "Flareon",
+        "Jellicent Male Form",
+        "Jellicent Female Form",
+        "Veluza"
       ]
     },
     "Round stuff": {
@@ -1172,7 +1458,14 @@
         "Porygon2",
         "Shieldon",
         "Sylveon",
-        "Jumpluff"
+        "Jumpluff",
+        "Shellder",
+        "Cloyster",
+        "Popplio",
+        "Chewtle",
+        "Drednaw",
+        "Pincurchin",
+        "Phione"
       ]
     },
     "Sharp stuff": {
@@ -1194,7 +1487,19 @@
         "Toxtricity Amped Form",
         "Toxtricity Low Key Form",
         "Floragato",
-        "Jolteon"
+        "Jolteon",
+        "Cloyster",
+        "Seadra",
+        "Staryu",
+        "Totodile",
+        "Croconaw",
+        "Feraligatr",
+        "Carvanha",
+        "Sharpedo",
+        "Mareanie",
+        "Toxapex",
+        "Pincurchin",
+        "Veluza"
       ]
     },
     "Shiny stuff": {
@@ -1249,7 +1554,18 @@
         "Glaceon",
         "Kyogre",
         "Raikou",
-        "Articuno"
+        "Articuno",
+        "Sableye",
+        "Jirachi",
+        "Feebas",
+        "Milotic",
+        "Shellder",
+        "Cloyster",
+        "Chinchou",
+        "Finneon",
+        "Lumineon",
+        "Popplio",
+        "Mareanie"
       ]
     },
     "Slender objects": {
@@ -1284,7 +1600,15 @@
         "Serperior",
         "Rookidee",
         "Corvisquire",
-        "Kilowattrel"
+        "Kilowattrel",
+        "Hydrapple",
+        "Horsea",
+        "Seadra",
+        "Kingdra",
+        "Croconaw",
+        "Barboach",
+        "Wiglett",
+        "Wugtrio"
       ]
     },
     "Soft stuff": {
@@ -1340,7 +1664,17 @@
         "Eevee",
         "Hoppip",
         "Skiploom",
-        "Jumpluff"
+        "Jumpluff",
+        "Mudkip",
+        "Marshtomp",
+        "Swampert",
+        "Barboach",
+        "Whiscash",
+        "Buizel",
+        "Floatzel",
+        "Stunfisk",
+        "Veluza",
+        "Phione"
       ]
     },
     "Spinning stuff": {
@@ -1360,7 +1694,14 @@
         "Poliwag",
         "Poliwhirl",
         "Aerodactyl",
-        "Skiploom"
+        "Skiploom",
+        "Horsea",
+        "Seadra",
+        "Staryu",
+        "Starmie",
+        "Buizel",
+        "Floatzel",
+        "Inkay"
       ]
     },
     "Spooky stuff": {
@@ -1392,7 +1733,16 @@
         "Dusknoir",
         "Dreepy",
         "Drakloak",
-        "Dragapult"
+        "Dragapult",
+        "Sableye",
+        "Pumpkaboo",
+        "Gourgeist",
+        "Frillish Male Form",
+        "Frillish Female Form",
+        "Jellicent Male Form",
+        "Jellicent Female Form",
+        "Malamar",
+        "Dhelmise"
       ]
     },
     "Stone stuff": {
@@ -1452,7 +1802,12 @@
         "Entei",
         "Volcanion",
         "Moltres",
-        "Mewtwo"
+        "Mewtwo",
+        "Drilbur",
+        "Corsola",
+        "Mudkip",
+        "Drednaw",
+        "Wugtrio"
       ]
     },
     "Strange stuff": {
@@ -1465,7 +1820,6 @@
         "Professor Tangrowth",
         "Drifloon",
         "Drifblim",
-        "Drilbur",
         "Litwick",
         "Lampent",
         "Chandelure",
@@ -1513,7 +1867,13 @@
         "Espeon",
         "Lugia",
         "Mewtwo",
-        "Mew"
+        "Mew",
+        "Jirachi",
+        "Staryu",
+        "Starmie",
+        "Inkay",
+        "Malamar",
+        "Bruxish"
       ]
     },
     "Symbols": {
@@ -1535,7 +1895,9 @@
         "Zapdos",
         "Moltres",
         "Lugia",
-        "Ho-Oh"
+        "Ho-Oh",
+        "Sharpedo",
+        "Dhelmise"
       ]
     },
     "Watching stuff": {
@@ -1601,7 +1963,18 @@
         "Umbreon",
         "Suicune",
         "Mewtwo",
-        "Mew"
+        "Mew",
+        "Sableye",
+        "Jirachi",
+        "Appletun",
+        "Marshtomp",
+        "Barboach",
+        "Whiscash",
+        "Frillish Male Form",
+        "Frillish Female Form",
+        "Stunfisk",
+        "Bruxish",
+        "Pincurchin"
       ]
     },
     "Wobbly stuff": {
@@ -1628,7 +2001,13 @@
         "Mismagius",
         "Snivy",
         "Cranidos",
-        "Hoppip"
+        "Hoppip",
+        "Jirachi",
+        "Totodile",
+        "Chinchou",
+        "Lanturn",
+        "Whiscash",
+        "Dhelmise"
       ]
     },
     "Wooden stuff": {
@@ -1680,7 +2059,12 @@
         "Corvisquire",
         "Corviknight",
         "Flareon",
-        "Ho-Oh"
+        "Ho-Oh",
+        "Applin",
+        "Flapple",
+        "Appletun",
+        "Dipplin",
+        "Hydrapple"
       ]
     }
   },
@@ -1783,7 +2167,32 @@
       "Zapdos",
       "Hoppip",
       "Skiploom",
-      "Jumpluff"
+      "Jumpluff",
+      "Floatzel",
+      "Brionne",
+      "Primarina",
+      "Staryu",
+      "Starmie",
+      "Finneon",
+      "Malamar",
+      "Marshtomp",
+      "Swampert",
+      "Pumpkaboo",
+      "Applin",
+      "Dipplin",
+      "Hydrapple",
+      "Popplio",
+      "Flapple",
+      "Croconaw",
+      "Feraligatr",
+      "Drednaw",
+      "Chewtle",
+      "Appletun",
+      "Mudkip",
+      "Gourgeist",
+      "Totodile",
+      "Buizel",
+      "Jirachi"
     ],
     "Dark": [
       "Koffing",
@@ -1845,7 +2254,20 @@
       "Noibat",
       "Noivern",
       "Umbreon",
-      "Mewtwo"
+      "Mewtwo",
+      "Lanturn",
+      "Lumineon",
+      "Inkay",
+      "Shellder",
+      "Kingdra",
+      "Golisopod",
+      "Frillish Male Form",
+      "Frillish Female Form",
+      "Wimpod",
+      "Sableye",
+      "Dhelmise",
+      "Jellicent Male Form",
+      "Jellicent Female Form"
     ],
     "Warm": [
       "Charmander",
@@ -1897,7 +2319,15 @@
       "Volcanion",
       "Moltres",
       "Ho-Oh",
-      "Mew"
+      "Mew",
+      "Corsola",
+      "Alomomola",
+      "Mareanie",
+      "Toxapex",
+      "Bruxish",
+      "Luvdisc",
+      "Phione",
+      "Carvanha"
     ],
     "Humid": [
       "Squirtle",
@@ -1973,7 +2403,21 @@
       "Vaporeon",
       "Kyogre",
       "Suicune",
-      "Lugia"
+      "Lugia",
+      "Stunfisk",
+      "Milotic",
+      "Corphish",
+      "Crawdaunt",
+      "Chinchou",
+      "Pincurchin",
+      "Sharpedo",
+      "Wiglett",
+      "Wugtrio",
+      "Feebas",
+      "Barboach",
+      "Whiscash",
+      "Seadra",
+      "Horsea"
     ],
     "Dry": [
       "Onix",
@@ -2006,7 +2450,10 @@
       "Amaura",
       "Aurorus",
       "Glaceon",
-      "Articuno"
+      "Articuno",
+      "Cloyster",
+      "Manaphy",
+      "Veluza"
     ]
   },
   "habitat_conflicts": {
@@ -2035,497 +2482,1202 @@
   },
   "evolution_families": [
     [
-      "Bulbasaur",
-      "Ivysaur",
-      "Venusaur"
-    ],
-    [
-      "Charizard",
-      "Charmander",
-      "Charmeleon"
-    ],
-    [
-      "Blastoise",
-      "Squirtle",
-      "Wartortle"
-    ],
-    [
-      "Pidgeot",
-      "Pidgeotto",
-      "Pidgey"
-    ],
-    [
-      "Arbok",
-      "Ekans"
-    ],
-    [
-      "Peakychu",
-      "Pichu",
-      "Pikachu",
-      "Raichu"
-    ],
-    [
-      "Clefable",
-      "Clefairy",
-      "Cleffa"
-    ],
-    [
-      "Ninetales",
-      "Vulpix"
-    ],
-    [
-      "Igglybuff",
-      "Jigglypuff",
-      "Wigglytuff"
-    ],
-    [
-      "Crobat",
-      "Golbat",
-      "Zubat"
-    ],
-    [
-      "Bellossom",
-      "Gloom",
-      "Oddish",
-      "Vileplume"
-    ],
-    [
-      "Paras",
-      "Parasect"
-    ],
-    [
-      "Venomoth",
-      "Venonat"
-    ],
-    [
-      "Diglett",
-      "Dugtrio"
-    ],
-    [
-      "Meowth",
-      "Persian"
-    ],
-    [
-      "Golduck",
-      "Psyduck"
-    ],
-    [
-      "Arcanine",
-      "Growlithe"
-    ],
-    [
-      "Politoed",
-      "Poliwag",
-      "Poliwhirl",
-      "Poliwrath"
-    ],
-    [
-      "Abra",
-      "Alakazam",
-      "Kadabra"
-    ],
-    [
-      "Machamp",
-      "Machoke",
-      "Machop"
-    ],
-    [
-      "Bellsprout",
-      "Victreebel",
-      "Weepinbell"
-    ],
-    [
-      "Geodude",
-      "Golem",
-      "Graveler"
-    ],
-    [
-      "Slowbro",
-      "Slowking",
-      "Slowpoke"
-    ],
-    [
-      "Magnemite",
-      "Magneton",
-      "Magnezone"
-    ],
-    [
-      "Grimer",
-      "Muk"
-    ],
-    [
-      "Gastly",
-      "Gengar",
-      "Haunter"
-    ],
-    [
-      "Onix",
-      "Steelix"
-    ],
-    [
-      "Electrode",
-      "Voltorb"
-    ],
-    [
-      "Exeggcute",
-      "Exeggutor"
-    ],
-    [
-      "Cubone",
-      "Marowak"
-    ],
-    [
-      "Hitmonchan",
-      "Hitmonlee",
-      "Hitmontop",
-      "Tyrogue"
-    ],
-    [
-      "Koffing",
-      "Weezing"
-    ],
-    [
-      "Blissey",
-      "Chansey",
-      "Happiny"
-    ],
-    [
-      "Tangela",
-      "Tangrowth"
-    ],
-    [
-      "Mime Jr.",
-      "Mr. Mime"
-    ],
-    [
-      "Scizor",
-      "Scyther"
-    ],
-    [
-      "Electabuzz",
-      "Electivire",
-      "Elekid"
-    ],
-    [
-      "Magby",
-      "Magmar",
-      "Magmortar"
-    ],
-    [
-      "Gyarados",
-      "Magikarp"
-    ],
-    [
-      "Eevee",
-      "Espeon",
-      "Flareon",
-      "Glaceon",
-      "Jolteon",
-      "Leafeon",
-      "Sylveon",
-      "Umbreon",
-      "Vaporeon"
-    ],
-    [
-      "Porygon",
-      "Porygon-Z",
-      "Porygon2"
-    ],
-    [
-      "Mosslax",
-      "Munchlax",
-      "Snorlax"
-    ],
-    [
-      "Dragonair",
-      "Dragonite",
-      "Dratini"
-    ],
-    [
-      "Cyndaquil",
-      "Quilava",
-      "Typhlosion"
-    ],
-    [
-      "Hoothoot",
-      "Noctowl"
-    ],
-    [
-      "Ariados",
-      "Spinarak"
-    ],
-    [
-      "Ampharos",
-      "Flaaffy",
-      "Mareep"
-    ],
-    [
-      "Azumarill",
-      "Azurill",
-      "Marill"
-    ],
-    [
-      "Bonsly",
-      "Sudowoodo"
-    ],
-    [
-      "Hoppip",
-      "Jumpluff",
-      "Skiploom"
-    ],
-    [
-      "Honchkrow",
-      "Murkrow"
-    ],
-    [
-      "Misdreavus",
-      "Mismagius"
-    ],
-    [
-      "Clodsire",
-      "Paldean Wooper"
-    ],
-    [
-      "Farigiraf",
-      "Girafarig"
-    ],
-    [
-      "Larvitar",
-      "Pupitar",
-      "Tyranitar"
-    ],
-    [
-      "Blaziken",
-      "Combusken",
-      "Torchic"
-    ],
-    [
-      "Lombre",
-      "Lotad",
-      "Ludicolo"
-    ],
-    [
-      "Pelipper",
-      "Wingull"
-    ],
-    [
-      "Gallade",
-      "Gardevoir",
-      "Kirlia",
-      "Ralts"
-    ],
-    [
-      "Hariyama",
-      "Makuhita"
-    ],
-    [
-      "Gulpin",
-      "Swalot"
-    ],
-    [
-      "Flygon",
-      "Trapinch",
-      "Vibrava"
-    ],
-    [
-      "Cacnea",
-      "Cacturne"
-    ],
-    [
-      "Altaria",
-      "Swablu"
-    ],
-    [
-      "Dusclops",
-      "Dusknoir",
-      "Duskull"
-    ],
-    [
-      "Gastrodon",
-      "Shellos"
-    ],
-    [
-      "Gastrodon East Sea",
-      "Shellos East Sea"
-    ],
-    [
-      "Drifblim",
-      "Drifloon"
-    ],
-    [
-      "Combee",
-      "Vespiquen"
-    ],
-    [
-      "Lucario",
-      "Riolu"
-    ],
-    [
-      "Empoleon",
-      "Piplup",
-      "Prinplup"
-    ],
-    [
-      "Kricketot",
-      "Kricketune"
-    ],
-    [
-      "Cranidos",
-      "Rampardos"
-    ],
-    [
-      "Bastiodon",
-      "Shieldon"
-    ],
-    [
-      "Conkeldurr",
-      "Gurdurr",
-      "Timburr"
-    ],
-    [
-      "Drilbur",
-      "Excadrill"
-    ],
-    [
-      "Chandelure",
-      "Lampent",
-      "Litwick"
-    ],
-    [
-      "Axew",
-      "Fraxure",
-      "Haxorus"
-    ],
-    [
-      "Larvesta",
-      "Volcarona"
-    ],
-    [
-      "Serperior",
-      "Servine",
-      "Snivy"
-    ],
-    [
-      "Garbodor",
-      "Trubbish"
-    ],
-    [
-      "Zoroark",
-      "Zorua"
-    ],
-    [
-      "Cinccino",
-      "Minccino"
-    ],
-    [
-      "Goodra",
-      "Goomy",
-      "Sliggoo"
-    ],
-    [
-      "Froakie",
-      "Frogadier",
-      "Greninja"
-    ],
-    [
-      "Noibat",
-      "Noivern"
-    ],
-    [
-      "Dartrix",
-      "Decidueye",
-      "Rowlet"
-    ],
-    [
-      "Charjabug",
-      "Grubbin",
-      "Vikavolt"
-    ],
-    [
-      "Toxel",
-      "Toxtricity Amped Form",
-      "Toxtricity Low Key Form"
-    ],
-    [
-      "Dragapult",
-      "Drakloak",
-      "Dreepy"
-    ],
-    [
-      "Corviknight",
-      "Corvisquire",
-      "Rookidee"
-    ],
-    [
-      "Greedent",
-      "Skwovet"
-    ],
-    [
-      "Cinderace",
-      "Raboot",
-      "Scorbunny"
-    ],
-    [
-      "Carkol",
-      "Coalossal",
-      "Rolycoly"
-    ],
-    [
-      "Dachsbun",
-      "Fidough"
-    ],
-    [
-      "Floragato",
-      "Meowscarada",
-      "Sprigatito"
-    ],
-    [
-      "Pawmi",
-      "Pawmo",
-      "Pawmot"
-    ],
-    [
-      "Tinkatink",
-      "Tinkaton",
-      "Tinkatuff"
-    ],
-    [
-      "Armarouge",
-      "Ceruledge",
-      "Charcadet"
-    ],
-    [
-      "Glimmet",
-      "Glimmora"
-    ],
-    [
-      "Gholdengo",
-      "Gimmighoul"
-    ],
-    [
-      "Kilowattrel",
-      "Wattrel"
-    ],
-    [
-      "Amaura",
-      "Aurorus"
-    ],
-    [
-      "Tyrantrum",
-      "Tyrunt"
-    ],
-    [
-      "Beldum",
-      "Metagross",
-      "Metang"
-    ],
-    [
-      "Illumise",
-      "Volbeat"
-    ],
-    [
-      "Minun",
-      "Plusle"
+      [
+        "Bulbasaur"
+      ],
+      [
+        "Ivysaur"
+      ],
+      [
+        "Venusaur"
+      ]
+    ],
+    [
+      [
+        "Charmander"
+      ],
+      [
+        "Charmeleon"
+      ],
+      [
+        "Charizard"
+      ]
+    ],
+    [
+      [
+        "Squirtle"
+      ],
+      [
+        "Wartortle"
+      ],
+      [
+        "Blastoise"
+      ]
+    ],
+    [
+      [
+        "Pidgey"
+      ],
+      [
+        "Pidgeotto"
+      ],
+      [
+        "Pidgeot"
+      ]
+    ],
+    [
+      [
+        "Ekans"
+      ],
+      [
+        "Arbok"
+      ]
+    ],
+    [
+      [
+        "Pichu"
+      ],
+      [
+        "Peakychu",
+        "Pikachu"
+      ],
+      [
+        "Raichu"
+      ]
+    ],
+    [
+      [
+        "Cleffa"
+      ],
+      [
+        "Clefairy"
+      ],
+      [
+        "Clefable"
+      ]
+    ],
+    [
+      [
+        "Vulpix"
+      ],
+      [
+        "Ninetales"
+      ]
+    ],
+    [
+      [
+        "Igglybuff"
+      ],
+      [
+        "Jigglypuff"
+      ],
+      [
+        "Wigglytuff"
+      ]
+    ],
+    [
+      [
+        "Zubat"
+      ],
+      [
+        "Golbat"
+      ],
+      [
+        "Crobat"
+      ]
+    ],
+    [
+      [
+        "Oddish"
+      ],
+      [
+        "Gloom"
+      ],
+      [
+        "Vileplume",
+        "Bellossom"
+      ]
+    ],
+    [
+      [
+        "Paras"
+      ],
+      [
+        "Parasect"
+      ]
+    ],
+    [
+      [
+        "Venonat"
+      ],
+      [
+        "Venomoth"
+      ]
+    ],
+    [
+      [
+        "Diglett"
+      ],
+      [
+        "Dugtrio"
+      ]
+    ],
+    [
+      [
+        "Meowth"
+      ],
+      [
+        "Persian"
+      ]
+    ],
+    [
+      [
+        "Psyduck"
+      ],
+      [
+        "Golduck"
+      ]
+    ],
+    [
+      [
+        "Growlithe"
+      ],
+      [
+        "Arcanine"
+      ]
+    ],
+    [
+      [
+        "Poliwag"
+      ],
+      [
+        "Poliwhirl"
+      ],
+      [
+        "Poliwrath",
+        "Politoed"
+      ]
+    ],
+    [
+      [
+        "Abra"
+      ],
+      [
+        "Kadabra"
+      ],
+      [
+        "Alakazam"
+      ]
+    ],
+    [
+      [
+        "Machop"
+      ],
+      [
+        "Machoke"
+      ],
+      [
+        "Machamp"
+      ]
+    ],
+    [
+      [
+        "Bellsprout"
+      ],
+      [
+        "Weepinbell"
+      ],
+      [
+        "Victreebel"
+      ]
+    ],
+    [
+      [
+        "Geodude"
+      ],
+      [
+        "Graveler"
+      ],
+      [
+        "Golem"
+      ]
+    ],
+    [
+      [
+        "Slowpoke"
+      ],
+      [
+        "Slowbro",
+        "Slowking"
+      ]
+    ],
+    [
+      [
+        "Magnemite"
+      ],
+      [
+        "Magneton"
+      ],
+      [
+        "Magnezone"
+      ]
+    ],
+    [
+      [
+        "Grimer"
+      ],
+      [
+        "Muk"
+      ]
+    ],
+    [
+      [
+        "Shellder"
+      ],
+      [
+        "Cloyster"
+      ]
+    ],
+    [
+      [
+        "Gastly"
+      ],
+      [
+        "Haunter"
+      ],
+      [
+        "Gengar"
+      ]
+    ],
+    [
+      [
+        "Onix"
+      ],
+      [
+        "Steelix"
+      ]
+    ],
+    [
+      [
+        "Voltorb"
+      ],
+      [
+        "Electrode"
+      ]
+    ],
+    [
+      [
+        "Exeggcute"
+      ],
+      [
+        "Exeggutor"
+      ]
+    ],
+    [
+      [
+        "Cubone"
+      ],
+      [
+        "Marowak"
+      ]
+    ],
+    [
+      [
+        "Tyrogue"
+      ],
+      [
+        "Hitmonlee",
+        "Hitmonchan",
+        "Hitmontop"
+      ]
+    ],
+    [
+      [
+        "Koffing"
+      ],
+      [
+        "Weezing"
+      ]
+    ],
+    [
+      [
+        "Happiny"
+      ],
+      [
+        "Chansey"
+      ],
+      [
+        "Blissey"
+      ]
+    ],
+    [
+      [
+        "Tangela"
+      ],
+      [
+        "Tangrowth",
+        "Professor Tangrowth"
+      ]
+    ],
+    [
+      [
+        "Horsea"
+      ],
+      [
+        "Seadra"
+      ],
+      [
+        "Kingdra"
+      ]
+    ],
+    [
+      [
+        "Staryu"
+      ],
+      [
+        "Starmie"
+      ]
+    ],
+    [
+      [
+        "Mime Jr."
+      ],
+      [
+        "Mr. Mime"
+      ]
+    ],
+    [
+      [
+        "Scyther"
+      ],
+      [
+        "Scizor"
+      ]
+    ],
+    [
+      [
+        "Elekid"
+      ],
+      [
+        "Electabuzz"
+      ],
+      [
+        "Electivire"
+      ]
+    ],
+    [
+      [
+        "Magby"
+      ],
+      [
+        "Magmar"
+      ],
+      [
+        "Magmortar"
+      ]
+    ],
+    [
+      [
+        "Magikarp"
+      ],
+      [
+        "Gyarados"
+      ]
+    ],
+    [
+      [
+        "Eevee"
+      ],
+      [
+        "Vaporeon",
+        "Jolteon",
+        "Flareon",
+        "Espeon",
+        "Umbreon",
+        "Leafeon",
+        "Glaceon",
+        "Sylveon"
+      ]
+    ],
+    [
+      [
+        "Porygon"
+      ],
+      [
+        "Porygon2"
+      ],
+      [
+        "Porygon-Z"
+      ]
+    ],
+    [
+      [
+        "Munchlax"
+      ],
+      [
+        "Mosslax",
+        "Snorlax"
+      ]
+    ],
+    [
+      [
+        "Dratini"
+      ],
+      [
+        "Dragonair"
+      ],
+      [
+        "Dragonite"
+      ]
+    ],
+    [
+      [
+        "Cyndaquil"
+      ],
+      [
+        "Quilava"
+      ],
+      [
+        "Typhlosion"
+      ]
+    ],
+    [
+      [
+        "Totodile"
+      ],
+      [
+        "Croconaw"
+      ],
+      [
+        "Feraligatr"
+      ]
+    ],
+    [
+      [
+        "Hoothoot"
+      ],
+      [
+        "Noctowl"
+      ]
+    ],
+    [
+      [
+        "Spinarak"
+      ],
+      [
+        "Ariados"
+      ]
+    ],
+    [
+      [
+        "Chinchou"
+      ],
+      [
+        "Lanturn"
+      ]
+    ],
+    [
+      [
+        "Mareep"
+      ],
+      [
+        "Flaaffy"
+      ],
+      [
+        "Ampharos"
+      ]
+    ],
+    [
+      [
+        "Azurill"
+      ],
+      [
+        "Marill"
+      ],
+      [
+        "Azumarill"
+      ]
+    ],
+    [
+      [
+        "Bonsly"
+      ],
+      [
+        "Sudowoodo"
+      ]
+    ],
+    [
+      [
+        "Hoppip"
+      ],
+      [
+        "Skiploom"
+      ],
+      [
+        "Jumpluff"
+      ]
+    ],
+    [
+      [
+        "Paldean Wooper"
+      ],
+      [
+        "Clodsire"
+      ]
+    ],
+    [
+      [
+        "Murkrow"
+      ],
+      [
+        "Honchkrow"
+      ]
+    ],
+    [
+      [
+        "Misdreavus"
+      ],
+      [
+        "Mismagius"
+      ]
+    ],
+    [
+      [
+        "Girafarig"
+      ],
+      [
+        "Farigiraf"
+      ]
+    ],
+    [
+      [
+        "Larvitar"
+      ],
+      [
+        "Pupitar"
+      ],
+      [
+        "Tyranitar"
+      ]
+    ],
+    [
+      [
+        "Torchic"
+      ],
+      [
+        "Combusken"
+      ],
+      [
+        "Blaziken"
+      ]
+    ],
+    [
+      [
+        "Mudkip"
+      ],
+      [
+        "Marshtomp"
+      ],
+      [
+        "Swampert"
+      ]
+    ],
+    [
+      [
+        "Lotad"
+      ],
+      [
+        "Lombre"
+      ],
+      [
+        "Ludicolo"
+      ]
+    ],
+    [
+      [
+        "Wingull"
+      ],
+      [
+        "Pelipper"
+      ]
+    ],
+    [
+      [
+        "Ralts"
+      ],
+      [
+        "Kirlia"
+      ],
+      [
+        "Gardevoir",
+        "Gallade"
+      ]
+    ],
+    [
+      [
+        "Makuhita"
+      ],
+      [
+        "Hariyama"
+      ]
+    ],
+    [
+      [
+        "Gulpin"
+      ],
+      [
+        "Swalot"
+      ]
+    ],
+    [
+      [
+        "Carvanha"
+      ],
+      [
+        "Sharpedo"
+      ]
+    ],
+    [
+      [
+        "Trapinch"
+      ],
+      [
+        "Vibrava"
+      ],
+      [
+        "Flygon"
+      ]
+    ],
+    [
+      [
+        "Cacnea"
+      ],
+      [
+        "Cacturne"
+      ]
+    ],
+    [
+      [
+        "Swablu"
+      ],
+      [
+        "Altaria"
+      ]
+    ],
+    [
+      [
+        "Barboach"
+      ],
+      [
+        "Whiscash"
+      ]
+    ],
+    [
+      [
+        "Corphish"
+      ],
+      [
+        "Crawdaunt"
+      ]
+    ],
+    [
+      [
+        "Feebas"
+      ],
+      [
+        "Milotic"
+      ]
+    ],
+    [
+      [
+        "Duskull"
+      ],
+      [
+        "Dusclops"
+      ],
+      [
+        "Dusknoir"
+      ]
+    ],
+    [
+      [
+        "Beldum"
+      ],
+      [
+        "Metang"
+      ],
+      [
+        "Metagross"
+      ]
+    ],
+    [
+      [
+        "Piplup"
+      ],
+      [
+        "Prinplup"
+      ],
+      [
+        "Empoleon"
+      ]
+    ],
+    [
+      [
+        "Kricketot"
+      ],
+      [
+        "Kricketune"
+      ]
+    ],
+    [
+      [
+        "Cranidos"
+      ],
+      [
+        "Rampardos"
+      ]
+    ],
+    [
+      [
+        "Shieldon"
+      ],
+      [
+        "Bastiodon"
+      ]
+    ],
+    [
+      [
+        "Combee"
+      ],
+      [
+        "Vespiquen"
+      ]
+    ],
+    [
+      [
+        "Buizel"
+      ],
+      [
+        "Floatzel"
+      ]
+    ],
+    [
+      [
+        "Shellos",
+        "Shellos East Sea"
+      ],
+      [
+        "Gastrodon",
+        "Gastrodon East Sea"
+      ]
+    ],
+    [
+      [
+        "Drifloon"
+      ],
+      [
+        "Drifblim"
+      ]
+    ],
+    [
+      [
+        "Riolu"
+      ],
+      [
+        "Lucario"
+      ]
+    ],
+    [
+      [
+        "Finneon"
+      ],
+      [
+        "Lumineon"
+      ]
+    ],
+    [
+      [
+        "Phione"
+      ],
+      [
+        "Manaphy"
+      ]
+    ],
+    [
+      [
+        "Snivy"
+      ],
+      [
+        "Servine"
+      ],
+      [
+        "Serperior"
+      ]
+    ],
+    [
+      [
+        "Drilbur"
+      ],
+      [
+        "Excadrill"
+      ]
+    ],
+    [
+      [
+        "Timburr"
+      ],
+      [
+        "Gurdurr"
+      ],
+      [
+        "Conkeldurr"
+      ]
+    ],
+    [
+      [
+        "Trubbish"
+      ],
+      [
+        "Garbodor"
+      ]
+    ],
+    [
+      [
+        "Zorua"
+      ],
+      [
+        "Zoroark"
+      ]
+    ],
+    [
+      [
+        "Minccino"
+      ],
+      [
+        "Cinccino"
+      ]
+    ],
+    [
+      [
+        "Frillish Female Form",
+        "Frillish Male Form"
+      ],
+      [
+        "Jellicent Female Form",
+        "Jellicent Male Form"
+      ]
+    ],
+    [
+      [
+        "Litwick"
+      ],
+      [
+        "Lampent"
+      ],
+      [
+        "Chandelure"
+      ]
+    ],
+    [
+      [
+        "Axew"
+      ],
+      [
+        "Fraxure"
+      ],
+      [
+        "Haxorus"
+      ]
+    ],
+    [
+      [
+        "Larvesta"
+      ],
+      [
+        "Volcarona"
+      ]
+    ],
+    [
+      [
+        "Froakie"
+      ],
+      [
+        "Frogadier"
+      ],
+      [
+        "Greninja"
+      ]
+    ],
+    [
+      [
+        "Inkay"
+      ],
+      [
+        "Malamar"
+      ]
+    ],
+    [
+      [
+        "Tyrunt"
+      ],
+      [
+        "Tyrantrum"
+      ]
+    ],
+    [
+      [
+        "Amaura"
+      ],
+      [
+        "Aurorus"
+      ]
+    ],
+    [
+      [
+        "Goomy"
+      ],
+      [
+        "Sliggoo"
+      ],
+      [
+        "Goodra"
+      ]
+    ],
+    [
+      [
+        "Pumpkaboo"
+      ],
+      [
+        "Gourgeist"
+      ]
+    ],
+    [
+      [
+        "Noibat"
+      ],
+      [
+        "Noivern"
+      ]
+    ],
+    [
+      [
+        "Rowlet"
+      ],
+      [
+        "Dartrix"
+      ],
+      [
+        "Decidueye"
+      ]
+    ],
+    [
+      [
+        "Popplio"
+      ],
+      [
+        "Brionne"
+      ],
+      [
+        "Primarina"
+      ]
+    ],
+    [
+      [
+        "Grubbin"
+      ],
+      [
+        "Charjabug"
+      ],
+      [
+        "Vikavolt"
+      ]
+    ],
+    [
+      [
+        "Mareanie"
+      ],
+      [
+        "Toxapex"
+      ]
+    ],
+    [
+      [
+        "Wimpod"
+      ],
+      [
+        "Golisopod"
+      ]
+    ],
+    [
+      [
+        "Scorbunny"
+      ],
+      [
+        "Raboot"
+      ],
+      [
+        "Cinderace"
+      ]
+    ],
+    [
+      [
+        "Skwovet"
+      ],
+      [
+        "Greedent"
+      ]
+    ],
+    [
+      [
+        "Rookidee"
+      ],
+      [
+        "Corvisquire"
+      ],
+      [
+        "Corviknight"
+      ]
+    ],
+    [
+      [
+        "Chewtle"
+      ],
+      [
+        "Drednaw"
+      ]
+    ],
+    [
+      [
+        "Rolycoly"
+      ],
+      [
+        "Carkol"
+      ],
+      [
+        "Coalossal"
+      ]
+    ],
+    [
+      [
+        "Applin"
+      ],
+      [
+        "Flapple",
+        "Appletun",
+        "Dipplin"
+      ],
+      [
+        "Hydrapple"
+      ]
+    ],
+    [
+      [
+        "Toxel"
+      ],
+      [
+        "Toxtricity Amped Form",
+        "Toxtricity Low Key Form"
+      ]
+    ],
+    [
+      [
+        "Dreepy"
+      ],
+      [
+        "Drakloak"
+      ],
+      [
+        "Dragapult"
+      ]
+    ],
+    [
+      [
+        "Sprigatito"
+      ],
+      [
+        "Floragato"
+      ],
+      [
+        "Meowscarada"
+      ]
+    ],
+    [
+      [
+        "Pawmi"
+      ],
+      [
+        "Pawmo"
+      ],
+      [
+        "Pawmot"
+      ]
+    ],
+    [
+      [
+        "Fidough"
+      ],
+      [
+        "Dachsbun"
+      ]
+    ],
+    [
+      [
+        "Charcadet"
+      ],
+      [
+        "Armarouge",
+        "Ceruledge"
+      ]
+    ],
+    [
+      [
+        "Wattrel"
+      ],
+      [
+        "Kilowattrel"
+      ]
+    ],
+    [
+      [
+        "Tinkatink"
+      ],
+      [
+        "Tinkatuff"
+      ],
+      [
+        "Tinkaton"
+      ]
+    ],
+    [
+      [
+        "Wiglett"
+      ],
+      [
+        "Wugtrio"
+      ]
+    ],
+    [
+      [
+        "Glimmet"
+      ],
+      [
+        "Glimmora"
+      ]
+    ],
+    [
+      [
+        "Tatsugiri Curly Form",
+        "Tatsugiri Droopy Form",
+        "Tatsugiri Stretchy Form"
+      ]
+    ],
+    [
+      [
+        "Gimmighoul"
+      ],
+      [
+        "Gholdengo"
+      ]
     ]
   ]
 }

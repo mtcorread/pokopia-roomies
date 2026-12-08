@@ -1,4 +1,4 @@
-import { pokemonPrefs, catToPokemon, getHabitat, getFamily, getFamilyMembers } from '../data.js';
+import { pokemonPrefs, catToPokemon, getHabitat, getFamily, familyLine } from '../data.js';
 import { isOwned, getWorld, addOwned } from '../settings.js';
 import { setupAutocomplete } from './autocomplete.js';
 import { esc, worldToClass, habitatBadge, catLink } from './helpers.js';
@@ -28,7 +28,7 @@ export function showPokemonPopup(name) {
     <p style="color: var(--text-dim); margin-bottom: 16px; font-size: 14px;">
       Likes ${cats.length} categories
       ${getHabitat(name) ? ` &middot; ${habitatBadge(name)} habitat` : ''}
-      ${getFamily(name) >= 0 ? ` &middot; Family: ${getFamilyMembers(name).map(esc).join(' &rarr; ')}` : ''}
+      ${getFamily(name) >= 0 ? ` &middot; Family: ${esc(familyLine(name))}` : ''}
       ${owned ? ` &middot; <span class="owned-marker ${world ? 'world-' + worldToClass(world) : 'world-unassigned'}" style="padding:3px 10px;border-radius:12px;font-size:12px;">${esc(world) || 'Owned (no world)'}</span>` : ''}
     </p>
     <div class="info-cats">
@@ -66,7 +66,7 @@ export function renderPokemonInfo(name) {
       <p style="color: var(--text-dim); margin-bottom: 16px;">
         Likes ${cats.length} categories
         ${getHabitat(name) ? ` &middot; ${habitatBadge(name)} habitat` : ''}
-        ${getFamily(name) >= 0 ? ` &middot; Family: ${getFamilyMembers(name).map(esc).join(' &rarr; ')}` : ''}
+        ${getFamily(name) >= 0 ? ` &middot; Family: ${esc(familyLine(name))}` : ''}
         ${owned ? ` &middot; <span class="owned-marker ${world ? 'world-' + worldToClass(world) : 'world-unassigned'}" style="padding:3px 10px;border-radius:12px;font-size:12px;">${esc(world) || 'Owned (no world)'}</span>` : ''}
         ${!owned ? ` &middot; <button class="btn btn-sm btn-success" data-action="add-owned" data-pokemon="${esc(name)}">Add to My Pokemon</button>` : ''}
       </p>

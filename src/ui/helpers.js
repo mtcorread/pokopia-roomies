@@ -16,6 +16,7 @@ export function worldToClass(world) {
     'Rocky Ridges': 'ridges',
     'Sparkling Skylands': 'skylands',
     'Pallet Town': 'pallet',
+    'Bubbly Basin': 'basin',
   };
   return map[world] || 'unassigned';
 }

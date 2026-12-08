@@ -1,6 +1,6 @@
 import POKOPIA_DATA from './pokopia-data.json';
 
-export const WORLDS = ['Withered Wasteland', 'Bleak Beach', 'Rocky Ridges', 'Sparkling Skylands', 'Pallet Town'];
+export const WORLDS = ['Withered Wasteland', 'Bleak Beach', 'Rocky Ridges', 'Sparkling Skylands', 'Pallet Town', 'Bubbly Basin'];
 
 export const pokemonPrefs = {};
 export const catToPokemon = {};
@@ -8,6 +8,7 @@ export const catUrl = {};
 export const pokemonHabitat = {};
 export const pokemonFamily = {};
 export const familyMembers = {};
+const familyStages = {};
 export const HABITAT_CONFLICTS = {
   Bright: ['Dark'],
   Dark: ['Bright', 'Warm'],
@@ -40,7 +41,10 @@ export function initData() {
   }
 
   if (data.evolution_families) {
-    data.evolution_families.forEach((members, idx) => {
+    // Each family is a list of evolution stages; branches and forms share a stage
+    data.evolution_families.forEach((stages, idx) => {
+      const members = stages.flat();
+      familyStages[idx] = stages;
       familyMembers[idx] = members;
       for (const p of members) {
         pokemonFamily[p] = idx;
@@ -122,4 +126,9 @@ export function sharedCategories(group) {
 
 export function setIntersection(a, b) {
   return new Set([...a].filter(x => b.has(x)));
+}
+
+// e.g. "Oddish → Gloom → Vileplume / Bellossom"
+export function familyLine(name) {
+  return (familyStages[getFamily(name)] || []).map(stage => stage.join(' / ')).join(' → ');
 }
