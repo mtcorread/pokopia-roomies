@@ -1,4 +1,4 @@
-import { getHabitat } from '../data.js';
+import { getHabitat, catUrl } from '../data.js';
 
 export function esc(str) {
   return str
@@ -24,6 +24,11 @@ export function habitatBadge(name) {
   const h = getHabitat(name);
   if (!h) return '';
   return `<span class="habitat-badge habitat-${h.toLowerCase()}">${esc(h)}</span>`;
+}
+
+// Category tag linking to the Serebii page that lists its items
+export function catLink(cat, className, label = cat) {
+  return `<a class="${className}" href="${esc(catUrl[cat])}" target="_blank" rel="noopener" title="See items on Serebii">${esc(label)}</a>`;
 }
 
 export function renderTags(container, items, onRemove) {

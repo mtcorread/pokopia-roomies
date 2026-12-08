@@ -1,7 +1,7 @@
 import { pokemonPrefs, catToPokemon, getHabitat, getFamily, getFamilyMembers } from '../data.js';
 import { isOwned, getWorld, addOwned } from '../settings.js';
 import { setupAutocomplete } from './autocomplete.js';
-import { esc, worldToClass, habitatBadge } from './helpers.js';
+import { esc, worldToClass, habitatBadge, catLink } from './helpers.js';
 import { switchTab } from './tabs.js';
 import { spriteImg } from '../sprites.js';
 
@@ -33,8 +33,7 @@ export function showPokemonPopup(name) {
     </p>
     <div class="info-cats">
       ${cats.map(c => {
-        const members = [...catToPokemon[c]].sort();
-        return `<div class="info-cat" title="${members.length} Pokemon like this">${esc(c)} (${members.length})</div>`;
+        return catLink(c, 'info-cat', `${c} (${catToPokemon[c].size})`);
       }).join('')}
     </div>
   `;
@@ -73,8 +72,7 @@ export function renderPokemonInfo(name) {
       </p>
       <div class="info-cats">
         ${cats.map(c => {
-          const members = [...catToPokemon[c]].sort();
-          return `<div class="info-cat" title="${members.length} Pokemon like this">${esc(c)} (${members.length})</div>`;
+          return catLink(c, 'info-cat', `${c} (${catToPokemon[c].size})`);
         }).join('')}
       </div>
     </div>

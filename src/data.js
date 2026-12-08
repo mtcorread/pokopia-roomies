@@ -4,6 +4,7 @@ export const WORLDS = ['Withered Wasteland', 'Bleak Beach', 'Rocky Ridges', 'Spa
 
 export const pokemonPrefs = {};
 export const catToPokemon = {};
+export const catUrl = {};
 export const pokemonHabitat = {};
 export const pokemonFamily = {};
 export const familyMembers = {};
@@ -23,6 +24,7 @@ export function initData() {
 
   for (const [category, info] of Object.entries(data.categories)) {
     catToPokemon[category] = new Set(info.pokemon);
+    catUrl[category] = info.url;
     for (const p of info.pokemon) {
       if (!pokemonPrefs[p]) pokemonPrefs[p] = new Set();
       pokemonPrefs[p].add(category);

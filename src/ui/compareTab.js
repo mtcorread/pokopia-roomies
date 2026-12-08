@@ -1,6 +1,6 @@
 import { pokemonPrefs, sharedCategories } from '../data.js';
 import { setupAutocomplete } from './autocomplete.js';
-import { esc, renderTags } from './helpers.js';
+import { esc, renderTags, catLink } from './helpers.js';
 
 let compareList = [];
 
@@ -37,7 +37,7 @@ export function initCompareTab() {
       <h3>Shared Categories (${common.size})</h3>
       <div class="info-cats">
         ${common.size > 0
-          ? [...common].sort().map(c => `<span class="info-cat">${esc(c)}</span>`).join('')
+          ? [...common].sort().map(c => catLink(c, 'info-cat')).join('')
           : '<p style="color:var(--text-dim)">No shared categories</p>'}
       </div>
     </div>`;
@@ -48,7 +48,7 @@ export function initCompareTab() {
         <h3>Only ${esc(name)} (${unique.size})</h3>
         <div class="info-cats">
           ${unique.size > 0
-            ? [...unique].sort().map(c => `<span class="info-cat">${esc(c)}</span>`).join('')
+            ? [...unique].sort().map(c => catLink(c, 'info-cat')).join('')
             : '<p style="color:var(--text-dim)">Nothing unique - all categories are shared!</p>'}
         </div>
       </div>`;

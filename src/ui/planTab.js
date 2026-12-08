@@ -4,7 +4,7 @@ import {
 } from '../data.js';
 import { planWithPool } from '../optimizer.js';
 import { settings, getWorld } from '../settings.js';
-import { esc, habitatBadge } from './helpers.js';
+import { esc, habitatBadge, catLink } from './helpers.js';
 import { showPokemonPopup } from './infoTab.js';
 import { spriteImg } from '../sprites.js';
 
@@ -97,7 +97,7 @@ function renderPlanResults(result, mode) {
           ${coreMembers.map(renderBadge).join('')}
         </div>
         ${cats.size > 0 ? `<div class="result-categories">
-          ${[...cats].sort().map(c => `<span class="cat-badge">${esc(c)}</span>`).join('')}
+          ${[...cats].sort().map(c => catLink(c, 'cat-badge')).join('')}
         </div>` : '<div style="color:var(--text-dim);font-size:13px;">No categories in common</div>'}
         ${(() => {
           // Find sub-groups: categories shared by 2+ members but not everyone
@@ -127,7 +127,7 @@ function renderPlanResults(result, mode) {
             ${groups.map(g =>
               `<div style="margin-bottom:6px; font-size:13px;">
                 <span style="color:var(--text-dim);">${g.members.map(p => esc(p)).join(', ')}</span>
-                &mdash; ${g.cats.sort().map(c => `<span class="cat-badge" style="font-size:11px;">${esc(c)}</span>`).join(' ')}
+                &mdash; ${g.cats.sort().map(c => catLink(c, 'cat-badge')).join(' ')}
               </div>`
             ).join('')}
           </div>`;

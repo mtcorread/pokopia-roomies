@@ -1,6 +1,6 @@
 import { pokemonPrefs, catToPokemon, getHabitat, getFamily, getFamilyMembers } from '../data.js';
 import { isOwned, getWorld } from '../settings.js';
-import { esc, worldToClass, habitatBadge } from './helpers.js';
+import { esc, worldToClass, habitatBadge, catLink } from './helpers.js';
 import { showPokemonInfo } from './infoTab.js';
 import { spriteImg } from '../sprites.js';
 
@@ -44,6 +44,7 @@ export function showCategoryDetail(catName) {
       <button class="cat-back-btn" data-action="back">&larr; Back</button>
       <h2 style="color:var(--gold);">${esc(catName)}</h2>
       <span style="color:var(--text-dim);font-size:14px;">${members.length} Pokemon</span>
+      ${catLink(catName, 'cat-badge', 'Items on Serebii ↗')}
     </div>
     ${members.map(p => {
       const cats = [...pokemonPrefs[p]].sort();
@@ -58,7 +59,7 @@ export function showCategoryDetail(catName) {
           ${owned ? '<span style="font-size:11px;color:var(--success);margin-left:6px;">OWNED</span>' : ''}
         </div>
         <div class="pkmn-meta">
-          ${cats.map(c => `<span class="pkmn-cat ${c === catName ? 'current' : ''}">${esc(c)}</span>`).join('')}
+          ${cats.map(c => catLink(c, `pkmn-cat ${c === catName ? 'current' : ''}`)).join('')}
         </div>
         ${fam ? `<div style="font-size:12px;color:var(--text-dim);width:100%;">Family: ${fam.map(esc).join(' → ')}</div>` : ''}
       </div>`;
@@ -70,6 +71,7 @@ export function showCategoryDetail(catName) {
   });
 
   detailEl.addEventListener('click', (e) => {
+    if (e.target.closest('a')) return;
     const card = e.target.closest('.cat-pokemon-card');
     if (card) showPokemonInfo(card.dataset.pokemon);
   });

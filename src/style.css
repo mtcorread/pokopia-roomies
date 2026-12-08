@@ -518,6 +518,8 @@ input[type="text"] { width: 300px; }
   transition: all 0.15s ease;
   border: 1px solid rgba(255, 255, 255, 0.04);
 }
+a.info-cat, a.cat-badge, a.pkmn-cat { text-decoration: none; }
+a.info-cat { color: var(--text); }
 .info-cat:hover {
   background: var(--surface3);
   border-color: rgba(142, 123, 207, 0.15);
@@ -993,8 +995,6 @@ input[type="text"] { width: 300px; }
   background: var(--surface3);
 }
 
-.modal-content .info-cat { cursor: default; }
-.modal-content .info-cat:hover { background: var(--surface2); }
 
 /* ============================================================
    SCROLLBAR
