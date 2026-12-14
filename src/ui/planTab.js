@@ -2,13 +2,13 @@ import {
   sharedCategories, getGroupHabitatConflicts, familyBonds,
   allPokemon, getFamily, sameFamily, pokemonPrefs, getUnderwater,
 } from '../data.js';
-import { planWithPool } from '../optimizer.js';
+import { planWithPool, pairGroups } from '../optimizer.js';
 import { settings, getWorld } from '../settings.js';
 import { esc, habitatBadge, catLink } from './helpers.js';
 import { showPokemonPopup } from './infoTab.js';
 import { spriteImg } from '../sprites.js';
 
-function renderPlanResults(result, mode) {
+function renderPlanResults(result, mode, buildings) {
   const container = document.getElementById('plan-results');
   const isAuto = mode === 'auto';
 
@@ -29,8 +29,12 @@ function renderPlanResults(result, mode) {
       </div>
       <div class="plan-stat">
         <div class="value">${result.houses.length}</div>
-        <div class="label">${isAuto ? 'Clusters' : 'Houses'}</div>
+        <div class="label">${isAuto ? 'Clusters' : buildings ? 'Groups' : 'Houses'}</div>
       </div>
+      ${buildings ? `<div class="plan-stat">
+        <div class="value">${buildings.length}</div>
+        <div class="label">Houses</div>
+      </div>` : ''}
       <div class="plan-stat">
         <div class="value">${result.totalScore}</div>
         <div class="label">Compatibility Score</div>
@@ -54,7 +58,22 @@ function renderPlanResults(result, mode) {
 
   const absorbedInfo = result.absorbedInfo || {};
 
-  result.houses.forEach((house, i) => {
+  // With pairing on, cards follow building order so both floors sit together
+  const cards = buildings
+    ? buildings.flatMap((floors, b) => floors.map((house, floor) => ({ house, b, floor, floors })))
+    : result.houses.map(house => ({ house }));
+
+  cards.forEach(({ house, b, floor, floors }, i) => {
+    if (floor === 0) {
+      const shared = [...sharedCategories(floors.flat())].sort();
+      html += `<div class="plan-building">
+        <div class="plan-building-header">
+          <h3>House ${b + 1}</h3>
+          ${floors.length < 2 ? '<span>No partner group found</span>'
+            : shared.length ? `<span>Both floors share</span> ${shared.map(c => catLink(c, 'cat-badge')).join('')}`
+            : '<span>No category shared by everyone</span>'}
+        </div>`;
+    }
     const coreMembers = house.filter(p => !absorbedInfo[p]);
     const absorbedMembers = house.filter(p => absorbedInfo[p]);
     const cats = sharedCategories(coreMembers.length >= 2 ? coreMembers : house);
@@ -87,7 +106,7 @@ function renderPlanResults(result, mode) {
     html += `
       <div class="plan-house ${houseClass}">
         <div class="plan-house-header">
-          <h3>${isAuto ? 'Cluster' : 'House'} ${i + 1} <span style="color:var(--text-dim);font-weight:400;font-size:13px;">(${house.length} Pokemon)</span></h3>
+          <h3>${buildings ? `Floor ${floor + 1}` : `${isAuto ? 'Cluster' : 'House'} ${i + 1}`} <span style="color:var(--text-dim);font-weight:400;font-size:13px;">(${house.length} Pokemon)</span></h3>
           <div>
             ${bonds > 0 ? `<span style="font-size:13px;color:var(--clr-primary-a0);margin-right:12px;">&#9829; ${bonds} family bond${bonds > 1 ? 's' : ''}</span>` : ''}
             <span class="plan-house-score ${scoreClass}">${cats.size} shared categor${cats.size === 1 ? 'y' : 'ies'}</span>
@@ -152,6 +171,7 @@ function renderPlanResults(result, mode) {
         </div>` : ''}
       </div>
     `;
+    if (buildings && floor === floors.length - 1) html += '</div>';
   });
 
   if (result.leftover.length > 0) {
@@ -204,8 +224,10 @@ export function initPlanTab() {
     worldRow.style.display = ownedToggle.checked ? 'flex' : 'none';
   });
 
+  const pairRow = document.getElementById('plan-pair-row');
   modeSelect.addEventListener('change', () => {
     sizeGroup.style.display = modeSelect.value === 'auto' ? 'none' : '';
+    pairRow.style.display = modeSelect.value === 'auto' ? 'none' : 'flex';
   });
 
   document.getElementById('btn-plan').addEventListener('click', () => {
@@ -223,7 +245,9 @@ export function initPlanTab() {
 
     setTimeout(() => {
       const result = planWithPool(pool, mode, respectHabitats, evoPriority);
-      renderPlanResults(result, mode);
+      const pair = mode !== 'auto' && document.getElementById('plan-pair-groups').checked;
+      const buildings = pair ? pairGroups(result.houses, respectHabitats, evoPriority) : null;
+      renderPlanResults(result, mode, buildings);
     }, 50);
   });
 }

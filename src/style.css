@@ -715,6 +715,23 @@ a.info-cat { color: var(--text); }
 .plan-house.no-shared { }
 .plan-house.leftover { opacity: 0.7; }
 
+.plan-building {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  padding: 14px 14px 4px;
+  margin-bottom: 18px;
+}
+.plan-building-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+.plan-building-header h3 { font-size: 16px; color: var(--text); margin-right: 8px; }
+
 .plan-house-header {
   display: flex;
   align-items: center;

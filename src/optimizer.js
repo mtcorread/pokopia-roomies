@@ -63,6 +63,59 @@ function happyPairsDelta(a, b) {
   return delta;
 }
 
+// Match finished groups two by two, e.g. the two floors of a prefab house.
+// Greedy best match first, then swap partners while the total improves.
+export function pairGroups(groups, respectHabitats, evoPriority) {
+  function score(a, b) {
+    const both = [...a, ...b];
+    if (respectHabitats && groupHasHabitatConflict(both)) return 0;
+    let s = happyPairsScore(both) - happyPairsScore(a) - happyPairsScore(b);
+    if (evoPriority) s += 50 * (familyBonds(both) - familyBonds(a) - familyBonds(b));
+    // The dilution can make s negative; any shared category still counts as a match
+    return happyPairsDelta(a, b) > 0 ? Math.max(s, 1) : 0;
+  }
+
+  const candidates = [];
+  for (let i = 0; i < groups.length; i++) {
+    for (let j = i + 1; j < groups.length; j++) {
+      const s = score(groups[i], groups[j]);
+      if (s > 0) candidates.push({ a: groups[i], b: groups[j], s });
+    }
+  }
+  candidates.sort((x, y) => y.s - x.s);
+
+  const used = new Set();
+  const pairs = [];
+  for (const { a, b } of candidates) {
+    if (used.has(a) || used.has(b)) continue;
+    used.add(a).add(b);
+    pairs.push([a, b]);
+  }
+
+  let improved = true;
+  while (improved) {
+    improved = false;
+    for (let i = 0; i < pairs.length; i++) {
+      for (let j = i + 1; j < pairs.length; j++) {
+        const [a, b] = pairs[i], [c, d] = pairs[j];
+        const now = score(a, b) + score(c, d);
+        for (const [x, y] of [[[a, c], [b, d]], [[a, d], [b, c]]]) {
+          const sx = score(...x), sy = score(...y);
+          if (sx > 0 && sy > 0 && sx + sy > now) {
+            pairs[i] = x;
+            pairs[j] = y;
+            improved = true;
+            break;
+          }
+        }
+      }
+    }
+  }
+
+  pairs.sort((x, y) => score(...y) - score(...x));
+  return [...pairs, ...groups.filter(g => !used.has(g)).map(g => [g])];
+}
+
 export function planWithPool(pool, mode, respectHabitats, evoPriority) {
   if (mode === 'auto') return planAutoWithPool(pool, respectHabitats, evoPriority);
   const [type, sizeStr] = mode.split('-');
