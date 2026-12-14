@@ -55,6 +55,11 @@ export function initData() {
   allPokemon = Object.keys(pokemonPrefs).sort();
 }
 
+// 'Full swimming', 'Walking on floor only', or '' if it can't go underwater
+export function getUnderwater(name) {
+  return POKOPIA_DATA.underwater[name] || '';
+}
+
 export function getHabitat(name) {
   return pokemonHabitat[name] || '';
 }

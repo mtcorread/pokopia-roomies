@@ -1,6 +1,6 @@
 import {
   sharedCategories, getGroupHabitatConflicts, familyBonds,
-  allPokemon, getFamily, sameFamily, pokemonPrefs,
+  allPokemon, getFamily, sameFamily, pokemonPrefs, getUnderwater,
 } from '../data.js';
 import { planWithPool } from '../optimizer.js';
 import { settings, getWorld } from '../settings.js';
@@ -180,15 +180,18 @@ function getPool() {
   const ownedOnly = document.getElementById('plan-owned-only').checked;
   const worldFilter = document.getElementById('plan-world').value;
 
+  const underwaterOnly = document.getElementById('plan-underwater').checked;
+  const canDive = p => !underwaterOnly || getUnderwater(p);
+
   if (!ownedOnly) {
-    return [...allPokemon];
+    return allPokemon.filter(canDive);
   }
 
   let owned = Object.keys(settings.owned);
   if (worldFilter) {
     owned = owned.filter(p => getWorld(p) === worldFilter);
   }
-  return owned;
+  return owned.filter(canDive);
 }
 
 export function initPlanTab() {

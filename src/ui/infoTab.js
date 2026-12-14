@@ -1,9 +1,14 @@
-import { pokemonPrefs, catToPokemon, getHabitat, getFamily, familyLine } from '../data.js';
+import { pokemonPrefs, catToPokemon, getHabitat, getFamily, familyLine, getUnderwater } from '../data.js';
 import { isOwned, getWorld, addOwned } from '../settings.js';
 import { setupAutocomplete } from './autocomplete.js';
 import { esc, worldToClass, habitatBadge, catLink } from './helpers.js';
 import { switchTab } from './tabs.js';
 import { spriteImg } from '../sprites.js';
+
+// Cloud islands have no worlds, so there is none to be missing
+function noWorldLabel() {
+  return document.body.classList.contains('on-island') ? 'Owned' : 'Owned (no world)';
+}
 
 export function showPokemonInfo(name) {
   switchTab('info');
@@ -28,8 +33,9 @@ export function showPokemonPopup(name) {
     <p style="color: var(--text-dim); margin-bottom: 16px; font-size: 14px;">
       Likes ${cats.length} categories
       ${getHabitat(name) ? ` &middot; ${habitatBadge(name)} habitat` : ''}
+      ${getUnderwater(name) ? ` &middot; Underwater: ${getUnderwater(name).toLowerCase()}` : ''}
       ${getFamily(name) >= 0 ? ` &middot; Family: ${esc(familyLine(name))}` : ''}
-      ${owned ? ` &middot; <span class="owned-marker ${world ? 'world-' + worldToClass(world) : 'world-unassigned'}" style="padding:3px 10px;border-radius:12px;font-size:12px;">${esc(world) || 'Owned (no world)'}</span>` : ''}
+      ${owned ? ` &middot; <span class="owned-marker ${world ? 'world-' + worldToClass(world) : 'world-unassigned'}" style="padding:3px 10px;border-radius:12px;font-size:12px;">${esc(world) || noWorldLabel()}</span>` : ''}
     </p>
     <div class="info-cats">
       ${cats.map(c => {
@@ -66,8 +72,9 @@ export function renderPokemonInfo(name) {
       <p style="color: var(--text-dim); margin-bottom: 16px;">
         Likes ${cats.length} categories
         ${getHabitat(name) ? ` &middot; ${habitatBadge(name)} habitat` : ''}
+        ${getUnderwater(name) ? ` &middot; Underwater: ${getUnderwater(name).toLowerCase()}` : ''}
         ${getFamily(name) >= 0 ? ` &middot; Family: ${esc(familyLine(name))}` : ''}
-        ${owned ? ` &middot; <span class="owned-marker ${world ? 'world-' + worldToClass(world) : 'world-unassigned'}" style="padding:3px 10px;border-radius:12px;font-size:12px;">${esc(world) || 'Owned (no world)'}</span>` : ''}
+        ${owned ? ` &middot; <span class="owned-marker ${world ? 'world-' + worldToClass(world) : 'world-unassigned'}" style="padding:3px 10px;border-radius:12px;font-size:12px;">${esc(world) || noWorldLabel()}</span>` : ''}
         ${!owned ? ` &middot; <button class="btn btn-sm btn-success" data-action="add-owned" data-pokemon="${esc(name)}">Add to My Pokemon</button>` : ''}
       </p>
       <div class="info-cats">
