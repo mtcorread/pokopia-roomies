@@ -522,6 +522,8 @@ input[type="text"] { width: 300px; }
   border: 1px solid rgba(255, 255, 255, 0.04);
 }
 a.info-cat, a.cat-badge, a.pkmn-cat { text-decoration: none; }
+a.name-link { color: inherit; text-decoration: none; }
+a.name-link:hover { text-decoration: underline; }
 a.info-cat { color: var(--text); }
 .info-cat:hover {
   background: var(--surface3);

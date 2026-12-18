@@ -1,4 +1,4 @@
-import { getHabitat, catUrl } from '../data.js';
+import { getHabitat, catUrl, getSerebiiUrl } from '../data.js';
 
 export function esc(str) {
   return str
@@ -30,6 +30,11 @@ export function habitatBadge(name) {
 // Category tag linking to the Serebii page that lists its items
 export function catLink(cat, className, label = cat) {
   return `<a class="${className}" href="${esc(catUrl[cat])}" target="_blank" rel="noopener" title="See items on Serebii">${esc(label)}</a>`;
+}
+
+// Pokemon name that opens its Serebii page
+export function pokemonNameLink(name) {
+  return `<a class="name-link" href="${esc(getSerebiiUrl(name))}" target="_blank" rel="noopener" title="Open on Serebii">${esc(name)}</a>`;
 }
 
 export function renderTags(container, items, onRemove) {

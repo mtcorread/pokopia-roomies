@@ -55,6 +55,11 @@ export function initData() {
   allPokemon = Object.keys(pokemonPrefs).sort();
 }
 
+export function getSerebiiUrl(name) {
+  const page = POKOPIA_DATA.serebii_pages[name];
+  return page ? `https://www.serebii.net/pokemonpokopia/pokedex/${encodeURIComponent(page)}.shtml` : '';
+}
+
 // 'Full swimming', 'Walking on floor only', or '' if it can't go underwater
 export function getUnderwater(name) {
   return POKOPIA_DATA.underwater[name] || '';

@@ -1,7 +1,7 @@
 import { pokemonPrefs, catToPokemon, getHabitat, getFamily, familyLine, getUnderwater } from '../data.js';
 import { isOwned, getWorld, addOwned } from '../settings.js';
 import { setupAutocomplete } from './autocomplete.js';
-import { esc, worldToClass, habitatBadge, catLink } from './helpers.js';
+import { esc, worldToClass, habitatBadge, catLink, pokemonNameLink } from './helpers.js';
 import { switchTab } from './tabs.js';
 import { spriteImg } from '../sprites.js';
 
@@ -28,7 +28,7 @@ export function showPokemonPopup(name) {
     <button class="modal-close">&times;</button>
     <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
       ${spriteImg(name, 'sprite-lg')}
-      <h3>${esc(name)}</h3>
+      <h3>${pokemonNameLink(name)}</h3>
     </div>
     <p style="color: var(--text-dim); margin-bottom: 16px; font-size: 14px;">
       Likes ${cats.length} categories
@@ -67,7 +67,7 @@ export function renderPokemonInfo(name) {
     <div class="info-card">
       <div style="display:flex;align-items:center;gap:10px;">
         ${spriteImg(name, 'sprite-lg')}
-        <h3>${esc(name)}</h3>
+        <h3>${pokemonNameLink(name)}</h3>
       </div>
       <p style="color: var(--text-dim); margin-bottom: 16px;">
         Likes ${cats.length} categories
